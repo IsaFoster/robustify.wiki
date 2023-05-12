@@ -1,0 +1,21 @@
+# Discrete
+## Binomial noise
+Binomial noise is named after the distribution of the features it is suitable for. Features that follow the binomial distribution are typically binary or count data.
+
+Binomial_noise(clean_data, level, feature_name=None, random_state=None):
+| Parameters:  |      |
+|--------------|:-----|
+|<div style="width:80px"></div>| **clean_data: ndarray or dataframe of shape (n_samples, n_features)** <br /> Array of the feature values that will be permuted. If dataframe, feature_name is required to determine which feature the noise should be applied to.
+|              | **level: float** <br /> The probability of each value to be permuted. If 0, feature is returned without changes. If 1, every value is flipped.
+|              | **feature_name:  str, deafult=None** <br /> If clean_data is a dataframe feature name is required to determine which feature will be permuted.  
+|              | **random_state: int, RandomState instance or None, deafult=None** <br /> Controls randomness in drawing from the distribution.
+
+| Returns:     |      |
+|--------------|:-----|
+|<div style="width:80px"></div>| **result: ndarray or dataframe of shape (n_samples, n_features)** <br/> Array or dataframe (depends on input format) with the noisy feature permuted.
+
+
+## Poisson noise
+
+#Continuos 
+## Gaussian 
