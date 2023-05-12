@@ -1,6 +1,6 @@
-| Parameters:  |      |
+|<h3 style="width:80px">**Parameters:**</h3>|    |
 |--------------|:-----|
-|<div style="width:80px"></div>| **X_train: ndarray, dataframe or sparse matrix of shape (n_samples, n_features)** <br /> <span style="font-weight: normal">The training input samples. Will be transformed to dataframe object (if it is not alredy) with column names from column_names property, or index values as names. Can contain the taget values if label_name is specified. </h1>
+|              | **X_train: ndarray, dataframe or sparse matrix of shape (n_samples, n_features)** <br /> <span style="font-weight: normal">The training input samples. Will be transformed to dataframe object (if it is not alredy) with column names from column_names property, or index values as names. Can contain the taget values if label_name is specified. </h1>
 |              | **y_train: ndarray, dataframe or sparse of shape (n_samples,) or (n_samples, n_outputs), deafult=None** <br /> The training target values, labels in classification, real numbers in regression. Required if label_name is None and if it is not included in X_train as a feature. 
 |              | **X_test:  ndarray, dataframe or sparse matrix of shape (n_samples, n_features)** <br /> The testing input samples. n_features must be equal for X_train and X_test, and in the same order. Will use column_names as specified in the column_names property, or indexes. Can contain the taget values if label_name is specified. 
 |              | **y_test: ndarray, dataframe or sparse of shape (n_samples,) or (n_samples, n_outputs), deafult=None**** <br /> The testing target values. Required if label_name is None and if it is not included in X_test as a feature. 
@@ -14,5 +14,5 @@
 |              | **plot: bool, deafult=True** <br /> Determines wheter plots of feature importances, variance and score are shown.  
 |              | **custom_train: callable, defult=None** <br />  Callable with signature train_func(model, X, y). Must return trained model object. Not required if model object has fit method with signature fit(X, y).  
 |              | **custom_predict: callable, deafult=None** <br /> Callable with signature predict_func(model, X). Must return list, ndarray, tensor, or dataframe of same length as X. Not required if model object has predict method with signature predict(X).
-| Returns:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |      |
+| <h3>Returns:</h3> |      |
 |<div style="width:80px"></div>| **result: \<link>Bunch or dict of such instances** <br/> Dictionary-like object, with the following attributes: <br/> **att1: typed** <br/> &nbsp;&nbsp;&nbsp;&nbsp; ex <br/> **att2: typed** <br/> &nbsp;&nbsp;&nbsp;&nbsp; ex <br/> **att3: typed** <br/> &nbsp;&nbsp;&nbsp;&nbsp; ex
