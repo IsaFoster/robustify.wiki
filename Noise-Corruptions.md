@@ -14,7 +14,5 @@
 |              | **plot: bool, deafult=True** <br /> Determines wheter plots of feature importances, variance and score are shown.  
 |              | **custom_train: callable, defult=None** <br />  Callable with signature train_func(model, X, y). Must return trained model object. Not required if model object has fit method with signature fit(X, y).  
 |              | **custom_predict: callable, deafult=None** <br /> Callable with signature predict_func(model, X). Must return list, ndarray, tensor, or dataframe of same length as X. Not required if model object has predict method with signature predict(X).
-
 | Returns:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |      |
-|--------------|:-----|
 |<div style="width:80px"></div>| **result: \<link>Bunch or dict of such instances** <br/> Dictionary-like object, with the following attributes: <br/> **att1: typed** <br/> &nbsp;&nbsp;&nbsp;&nbsp; ex <br/> **att2: typed** <br/> &nbsp;&nbsp;&nbsp;&nbsp; ex <br/> **att3: typed** <br/> &nbsp;&nbsp;&nbsp;&nbsp; ex
